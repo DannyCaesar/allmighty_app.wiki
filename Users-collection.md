@@ -9,12 +9,12 @@
 ```test_db```
 
 ## Structure
-```json
+```JavaScript
 {
   "_id": ObjectId(""),
   "name": "string",
   "surname": "string",
   "username": "string",
-  "password: "string"
+  "password": "string"
 }
 ```
