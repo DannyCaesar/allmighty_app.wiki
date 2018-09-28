@@ -18,7 +18,7 @@
 ``` heroku config:get MONGODB_URI ```
 
 ## Steps to pre-deployment
-* in **package.json** change start to ```"start": "node server/index.js"
+* in **package.json** change start to ``"start": "node server/index.js"``
 * make sure that index.html can load all resources in it
 * remove ```build/``` from **.gitignore**
 * in **server.config.js** change ```mongo_dictionary_db``` and ```mongo_port``` 
