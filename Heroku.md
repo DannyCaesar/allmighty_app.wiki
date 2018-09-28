@@ -2,20 +2,20 @@
 
 ## Deployment
 ### Heroku init 
-``` git add . ```
-``` git commit -m "Heroku" ```
-``` heroku create ```
-``` git push heroku master ```
+* ``` git add . ```
+* ``` git commit -m "Heroku" ```
+* ``` heroku create ```
+* ``` git push heroku master ```
 
 ### Heroku update
-``` git add . ```
-``` git commit -m "Heroku" ```
-``` heroku git:remote -a protected-inlet-19599 ```
-``` git push heroku master ```
+* ``` git add . ```
+* ``` git commit -m "Heroku" ```
+* ``` heroku git:remote -a protected-inlet-19599 ```
+* ``` git push heroku master ```
 
 ### Heroku MongoDB
-``` heroku addons:create mongolab ```
-``` heroku config:get MONGODB_URI ```
+* ``` heroku addons:create mongolab ```
+* ``` heroku config:get MONGODB_URI ```
 
 ## Steps to pre-deployment
 * in **package.json** change start to ``"start": "node server/index.js"``
